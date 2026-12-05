@@ -1,0 +1,25 @@
+# Python environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Datasets: downloaded locally, not redistributed (see data/*/SOURCE.md)
+data/TransXion/*
+!data/TransXion/SOURCE.md
+data/amlworld/*
+!data/amlworld/SOURCE.md
+
+# Derived data, logs and per-run outputs (predictions, model weights)
+artifacts/
+results/runs/
+results/wp11/
+results/wp12/refit/
+results/figures/
+
+# Upload and result archives of the GPU run chains (written to the repo root)
+*_upload.zip
+*_out.zip
+
+# OS files
+.DS_Store
+Thumbs.db

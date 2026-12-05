@@ -1,0 +1,4 @@
+extends: base.yaml
+wp: wp0
+model: smoke
+device: cpu

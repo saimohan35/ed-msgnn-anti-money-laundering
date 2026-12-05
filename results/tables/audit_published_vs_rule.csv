@@ -1,0 +1,13 @@
+model,source,auc,ap,f1
+Multi-GIN,"TransXion paper, Table 3",0.9688,0.2878,0.434
+Multi-GIN+EU,"TransXion paper, Table 3",0.9528,0.269,0.4247
+Multi-PNA,"TransXion paper, Table 3",0.9683,0.3508,0.4865
+Multi-PNA+EU,"TransXion paper, Table 3",0.9681,0.346,0.4674
+Multi-GAT,"TransXion paper, Table 3",0.9516,0.2779,0.4336
+XGBoost,"TransXion paper, Table 3",0.7869,0.1716,0.2375
+LightGBM,"TransXion paper, Table 3",0.4128,0.0313,0.1383
+rule:decimals_raw,"this work, amlgnn.evaluate (test, RAW)",0.998509,0.333333,0.5
+rule:zero_fee_raw,"this work, amlgnn.evaluate (test, RAW)",0.945435,0.0399273,0.082551
+rule:twin_second_raw,"this work, amlgnn.evaluate (test, RAW)",0.646677,0.147947,0.370112
+rule:merchant_sender,"this work, amlgnn.evaluate (test, SANITISED)",0.667503,0.119895,0.34471
+rule:twin_minute,"this work, amlgnn.evaluate (test, SANITISED)",0.56309,0.0618384,0.2

@@ -1,0 +1,5 @@
+variant,features,target,val_auc,val_ap,val_base_rate,test_auc,test_ap,test_base_rate
+SANITISED,log1p_amount fmt hour weekday same_bank src_is_merchant dst_is_merchant,injected,0.776957,0.321115,0.00384924,0.79139,0.341161,0.00446657
+SANITISED_no_type,log1p_amount fmt hour weekday same_bank,injected,0.586408,0.00571534,0.00384924,0.587613,0.00689571,0.00446657
+RAW_fee_only,raw_log1p_amount fmt raw_hour weekday same_bank src_is_merchant dst_is_merchant raw_fee_ratio,injected,0.997793,0.937439,0.00384924,0.998148,0.94823,0.00446657
+RAW,raw_log1p_amount fmt raw_hour weekday same_bank src_is_merchant dst_is_merchant raw_fee_ratio raw_decimals_gt2,injected,1,1,0.00384924,1,1,0.00446657

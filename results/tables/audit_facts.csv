@@ -1,0 +1,15 @@
+fact,value
+n_banks,30
+test_laundering_accounts,1047
+test_laundering_accounts_also_laundering_in_train,0
+val_laundering_accounts_also_laundering_in_train,9
+merchant_sender_tx,5042
+merchant_sender_laundering_share,0.3760412534708449
+laundering_all_cny_to_cny,True
+backbone_zero_fee_share_amount_gt10,0.03248695078593029
+injected_zero_fee_share,1.0
+injected_twin_share,0.20185331513540694
+backbone_twin_share,1.3265902749656828e-06
+self_loop_tx,39
+self_loop_laundering_tx,18
+amount_rounding_collisions_injected,0

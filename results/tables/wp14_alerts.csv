@@ -1,0 +1,15 @@
+model,factor,level,alerts,tp,fp,precision,fp_share
+edmsgnn,sender_type,merchant,762,291,471,0.38188976377952755,0.20059625212947188
+edmsgnn,sender_type,person,2268,391,1877,0.17239858906525574,0.7994037478705281
+edmsgnn,in_laundering_component,no,60,0,60,0.0,0.02555366269165247
+edmsgnn,in_laundering_component,yes,2970,682,2288,0.22962962962962963,0.9744463373083475
+edmsgnn,group,backbone,1197,0,1197,0.0,0.5097955706984668
+edmsgnn,group,companion,1151,0,1151,0.0,0.49020442930153324
+edmsgnn,group,laundering,682,682,0,1.0,0.0
+lgbm_all,sender_type,merchant,849,300,549,0.35335689045936397,0.24651998203861697
+lgbm_all,sender_type,person,2181,503,1678,0.23062815222375058,0.753480017961383
+lgbm_all,in_laundering_component,no,295,0,295,0.0,0.13246519982038618
+lgbm_all,in_laundering_component,yes,2735,803,1932,0.2936014625228519,0.8675348001796138
+lgbm_all,group,backbone,668,0,668,0.0,0.29995509654243374
+lgbm_all,group,companion,1559,0,1559,0.0,0.7000449034575662
+lgbm_all,group,laundering,803,803,0,1.0,0.0

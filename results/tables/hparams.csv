@@ -1,0 +1,35 @@
+wp,model,view,variant,search_space,batch_size,n_trials,lr,val_sub_ap,winner,best_epoch,epochs_run,stopped
+wp7,sage,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.0003,0.21290672914722875,False,9,16,early_stopping
+wp7,sage,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.001,0.23518342074075693,True,16,23,early_stopping
+wp7,seq_pretrained,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.0003,0.3364658341905022,True,11,18,early_stopping
+wp7,seq_pretrained,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.001,0.3362325305098418,False,5,12,early_stopping
+wp7,seq_scratch,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.0003,0.29407209094371467,True,8,15,early_stopping
+wp7,seq_scratch,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.001,0.2875091025978755,False,3,10,early_stopping
+wp7,multi_gin,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.0003,0.3797536191897772,False,9,16,early_stopping
+wp7,multi_gin,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.001,0.38275914402637073,True,9,16,early_stopping
+wp7,gat_edge,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.0003,0.37125059309463165,True,14,21,early_stopping
+wp7,gat_edge,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.001,0.35464613418504737,False,7,14,early_stopping
+wp7,multi_gin,RAW,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.0003,0.37111154043882666,False,5,12,early_stopping
+wp7,multi_gin,RAW,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.001,0.37638593383355756,True,9,16,early_stopping
+wp7,tgat,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.0003,0.35536685248533306,False,9,16,early_stopping
+wp7,tgat,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.001,0.3622329852906613,True,5,12,early_stopping
+wp7,multi_pna,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.0003,0.37969616907612425,False,5,12,early_stopping
+wp7,multi_pna,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.001,0.3923663166228765,True,9,16,early_stopping
+wp7,multi_pna_tab,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.0003,0.4131568166433432,False,12,19,early_stopping
+wp7,multi_pna_tab,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.001,0.42395996214804316,True,5,12,early_stopping
+wp9,edmsgnn_lam05,SANITISED,default,"lr in {3e-4, 1e-3} on seed 0; d 64, 2 layers, 4 heads, dropout 0.1, focal gamma 2 alpha 0.75 (fixed), lambda_rank 0.5",128,2,0.0003,0.3235683099922314,False,2,9,early_stopping
+wp9,edmsgnn_lam05,SANITISED,default,"lr in {3e-4, 1e-3} on seed 0; d 64, 2 layers, 4 heads, dropout 0.1, focal gamma 2 alpha 0.75 (fixed), lambda_rank 0.5",128,2,0.001,0.3308596114903782,True,5,12,early_stopping
+wp7,graph_tf,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.0003,0.34339845706570915,True,18,25,early_stopping
+wp7,graph_tf,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.001,0.342341690778836,False,9,16,early_stopping
+wp9,edmsgnn,SANITISED,default,"lr in {3e-4, 1e-3} on seed 0; d 64, 2 layers, 4 heads, dropout 0.1, focal gamma 2 alpha 0.75 (fixed), lambda_rank 0.05",128,2,0.0003,0.4487457993622579,True,5,12,early_stopping
+wp9,edmsgnn,SANITISED,default,"lr in {3e-4, 1e-3} on seed 0; d 64, 2 layers, 4 heads, dropout 0.1, focal gamma 2 alpha 0.75 (fixed), lambda_rank 0.05",128,2,0.001,0.4414038392040157,False,6,13,early_stopping
+wp13,multi_pna,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.0003,0.6545337818139579,True,11,18,early_stopping
+wp13,multi_pna,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.001,0.6322317174252052,False,8,15,early_stopping
+wp13,seq_pretrained,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.0003,0.4998394062005574,False,13,20,early_stopping
+wp13,seq_pretrained,SANITISED,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.001,0.5117664643013183,True,2,9,early_stopping
+wp13,edmsgnn_nosem,SANITISED,default,"lr in {3e-4, 1e-3} on seed 0; d 64, 2 layers, 4 heads, dropout 0.1, focal gamma 2 alpha 0.75 (fixed), lambda_rank 0.05",128,2,0.0003,0.5834415091052422,False,13,20,early_stopping
+wp13,edmsgnn_nosem,SANITISED,default,"lr in {3e-4, 1e-3} on seed 0; d 64, 2 layers, 4 heads, dropout 0.1, focal gamma 2 alpha 0.75 (fixed), lambda_rank 0.05",128,2,0.001,0.5977423352025867,True,21,28,early_stopping
+wp7,multi_pna,RAW,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.0003,0.39703919437369684,True,12,19,early_stopping
+wp7,multi_pna,RAW,default,"lr in {3e-4, 1e-3}; hidden 64, 2 layers, dropout 0.1, focal gamma 2 alpha 0.75",128,2,0.001,0.3927109587757035,False,12,19,early_stopping
+wp9,edmsgnn_raw,RAW,default,"lr in {3e-4, 1e-3} on seed 0; d 64, 2 layers, 4 heads, dropout 0.1, focal gamma 2 alpha 0.75 (fixed), lambda_rank 0.05",128,2,0.0003,0.4312234661391713,False,5,12,early_stopping
+wp9,edmsgnn_raw,RAW,default,"lr in {3e-4, 1e-3} on seed 0; d 64, 2 layers, 4 heads, dropout 0.1, focal gamma 2 alpha 0.75 (fixed), lambda_rank 0.05",128,2,0.001,0.45791886321704917,True,3,10,early_stopping

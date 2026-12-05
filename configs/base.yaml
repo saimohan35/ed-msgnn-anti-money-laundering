@@ -1,0 +1,13 @@
+# Base config: every run config extends this file.
+dataset: transxion
+view: SANITISED   # SANITISED (default) or RAW
+seed: 0
+device: auto      # auto | cpu | cuda
+wp: wp0
+model: none
+variant: default
+paths:
+  data_root: data
+  artifacts: artifacts
+  results: results/runs
+params: {}

@@ -1,0 +1,14 @@
+# Published results on TransXion, transcribed from Table 3 of the dataset paper.
+# Source: "TransXion: A High-Fidelity Graph Benchmark for Realistic Anti-Money
+# Laundering" (code and data: https://github.com/chaos-max/TransXion).
+# Paper: arXiv 2604.17420 (v2), Table 3.
+# Values are test-set AUC, AP and F1 as reported; not reproduced by us.
+source: "TransXion paper, Table 3"
+models:
+  Multi-GIN:     {auc: 0.9688, ap: 0.2878, f1: 0.4340}
+  Multi-GIN+EU:  {auc: 0.9528, ap: 0.2690, f1: 0.4247}
+  Multi-PNA:     {auc: 0.9683, ap: 0.3508, f1: 0.4865}
+  Multi-PNA+EU:  {auc: 0.9681, ap: 0.3460, f1: 0.4674}
+  Multi-GAT:     {auc: 0.9516, ap: 0.2779, f1: 0.4336}
+  XGBoost:       {auc: 0.7869, ap: 0.1716, f1: 0.2375}
+  LightGBM:      {auc: 0.4128, ap: 0.0313, f1: 0.1383}

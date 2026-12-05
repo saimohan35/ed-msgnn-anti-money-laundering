@@ -1,0 +1,4 @@
+key,n_shap_rows,n_positives,additivity_max_err,top1,top2,top3,has_decimals_feature,has_fee_ratio,waterfall_rows
+xgb_profile_raw,20875,902,1.9184313714504242e-05,T_fee_ratio,T_log_amount,T_same_bank,False,True,"{""tp"": 2446413, ""fp"": 2456927, ""fn"": 2991895}"
+xgb_profile_sanitised,20875,902,2.9101865948177874e-06,T_src_is_merchant,P_dst_m_age_years,P_dst_age,False,False,"{""tp"": 2426026, ""fp"": 2424103, ""fn"": 2503561}"
+lgbm_all_sanitised,20875,902,2.708944180085382e-14,G_dst_indeg_7d,G_dst_indeg_1d,G_src_outdeg_7d,False,False,"{""tp"": 2509058, ""fp"": 2766268, ""fn"": 2451829}"

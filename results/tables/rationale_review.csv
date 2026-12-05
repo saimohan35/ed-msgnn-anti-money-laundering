@@ -1,0 +1,775 @@
+row_id,prompt,rationale,supported,relevant,comment,llm_run
+2436318,"SENDER: A 29-year-old married male business owner with associate degree education.
+RECEIVER: A Medium Food & Beverage merchant, Active, established 2015, registered capital 18,000,000 CNY.
+TRANSACTION: 79.74 CNY by Mobile on Wednesday at 16:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 1.5 h earlier: sent 99.64 CNY by Mobile to a merchant
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 1.5 h earlier: received 99.64 CNY by Mobile from a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 1.5 h earlier: sender to receiver, 99.64 CNY by Mobile
+Is this transaction suspicious? Answer Yes or No.","1. The sender and receiver exchanged the exact same amount (99.64 CNY) 1.5 hours earlier via mobile payment, indicating a prior reciprocal transaction.
+2. The receiver is a food & beverage merchant and recently received 99.64 CNY from a person, which is a common payment type for such businesses.
+3. The timing and amount match the receiver's recent incoming transaction, suggesting the current payment is consistent with the receiver's typical business activity.",N,N,reason 1 invents a reciprocal exchange (prior payment was one-way); reason 3 says amount matches but 79.74 != 99.64,wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2463019,"SENDER: A Medium Retail merchant, Active, established 2014, registered capital 25,000,000 CNY.
+RECEIVER: A 27-year-old single male retired with associate degree education. In a typical month this account makes 1 payment (median 48 CNY, mostly by Mobile) and receives 1 payment (median 192 CNY). It pays 67% of the time to merchants, mainly in E-commerce and Financial Services. It is most active between 09:00 and 12:00.
+TRANSACTION: 45.11 CNY by Cash on Sunday at 06:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 29 min earlier: received 16.31 CNY by Cash from a person
+- 3.4 h earlier: received 66.08 CNY by Mobile from a person
+- 3.5 h earlier: sent 101.36 CNY by Transfer to a person
+- 10.0 h earlier: received 397.53 CNY by Mobile from a person
+- 11.4 h earlier: received 49.92 CNY by Cash from a person
+- 11.7 h earlier: received 2.86 GBP by Mobile from a person
+- 13.0 h earlier: received 127.52 CNY by Card from a person
+- 13.1 h earlier: received 46.33 CNY by Cash from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 21.1 h earlier: received 59.27 CNY by Card from a merchant
+- 284.9 d earlier: sent 5.18 CAD by Mobile to a merchant
+- 288.5 d earlier: sent 63.11 CNY by Mobile to a person
+- 290.0 d earlier: sent 4.42 CNY by Card to a person
+- 291.8 d earlier: sent 152,513.97 CNY by Transfer to a merchant
+- 292.8 d earlier: sent 6.25 CNY by Transfer to a merchant
+- 292.9 d earlier: sent 128.55 CNY by Cash to a merchant
+- 293.8 d earlier: sent 17.81 CNY by Cash to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 21.1 h earlier: sender to receiver, 59.27 CNY by Card
+Is this transaction suspicious? Answer Yes or No.","1. The receiver typically sends most of their payments (67%) to merchants, especially in e-commerce and financial services, but this transaction involves the receiver **receiving** cash from the sender, which is less typical for this account's pattern of outgoing payments.
+
+2. The receiver's recent transactions are almost exclusively outgoing (sends), with only one of the last eight being an incoming payment, and that was by card, not cash.
+
+3. The timing (Sunday at 06:00) and the low amount (45.11 CNY) are unusual for the receiver, who is most active between 09:00 and 12:00 and usually receives higher-value card payments.",N,Y,reason 3 invents 'usually receives higher-value card payments',wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2474242,"SENDER: A Medium Food & Beverage merchant, Active, established 2017, registered capital 15,000,000 CNY.
+RECEIVER: A 45-year-old married male freelancer with bachelor's degree education.
+TRANSACTION: 26.58 CNY by Transfer on Monday at 09:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 29 min earlier: received 33.40 CNY by Mobile from a person
+- 2.6 h earlier: received 4.52 CNY by Cash from a person
+- 3.8 h earlier: sent 22.99 CNY by Transfer to a person
+- 6.7 h earlier: received 39.31 CNY by Mobile from a person
+- 13.1 h earlier: received 27.97 CNY by Card from a person
+- 13.2 h earlier: received 44.80 CNY by Mobile from a person
+- 14.0 h earlier: received 228.46 CNY by Mobile from a person
+- 14.3 h earlier: received 41.79 CNY by Transfer from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 3.8 h earlier: received 22.99 CNY by Transfer from a merchant
+- 16.7 h earlier: sent 220.11 CNY by Mobile to a person
+- 24.6 h earlier: sent 83.90 CNY by Cash to a merchant
+- 31.2 h earlier: sent 322.93 CNY by Card to a merchant
+- 4.9 d earlier: sent 168.50 CNY by Mobile to a person
+- 5.6 d earlier: sent 79.79 CNY by Card to a merchant
+- 5.9 d earlier: sent 145.75 CNY by Cash to a person
+- 7.9 d earlier: sent 93.16 CNY by Mobile to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 3.8 h earlier: sender to receiver, 22.99 CNY by Transfer
+Is this transaction suspicious? Answer Yes or No.","1. The receiver, a freelancer with no clear business ties, is sending large amounts of money (e.g., 322.93 CNY by Card, 168.50 CNY by Mobile) to others, which is inconsistent with typical personal spending patterns for someone in their 40s with a bachelor's degree and no evident business activity.
+
+2. The sender is a long-established food & beverage merchant with a regular business profile, but their recent transactions show a mix of both receiving and sending moderate amounts, which is normal for a merchant. However, the receiver is primarily a sender of large, infrequent payments, which is atypical for a freelancer who would likely receive rather than send such sums.
+
+3. The specific prior transaction between them was a transfer of 22.99 CNY from sender to receiver 3.8 hours earlier, but the current transaction is a small outgoing transfer from the receiver, which is unusual given the receiver's pattern of large outgoing payments and lack of obvious business receipts.",N,N,invents 'large amounts' baseline for a freelancer; reason 3 says current transaction is an outgoing transfer from the receiver (it is sender to receiver),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2493981,"SENDER: A Medium Retail merchant, Active, established 2014, registered capital 25,000,000 CNY.
+RECEIVER: A 27-year-old single female business owner with associate degree education. In a typical month this account makes 14 payments (median 39 CNY, mostly by Card) and receives 2 payments (median 56 CNY). It pays 79% of the time to merchants, mainly in Food & Beverage and E-commerce. It is most active between 12:00 and 15:00.
+TRANSACTION: 241.65 CNY by Card on Wednesday at 15:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 2.6 h earlier: received 168.11 CNY by Cash from a person
+- 4.7 h earlier: received 45.83 CNY by Card from a person
+- 5.2 h earlier: sent 270.45 CNY by Card to a person
+- 6.0 h earlier: sent 53.43 CNY by Mobile to a person
+- 6.3 h earlier: received 21.96 CNY by Mobile from a person
+- 7.8 h earlier: sent 43.25 CNY by Mobile to a person
+- 8.9 h earlier: received 12.53 CNY by Transfer from a person
+- 9.2 h earlier: sent 43.27 CNY by Mobile to a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 5.2 h earlier: received 270.45 CNY by Card from a merchant
+- 205.8 d earlier: sent 17.61 CNY by Mobile to a merchant
+- 205.9 d earlier: sent 99.92 CNY by Transfer to a merchant
+- 206.2 d earlier: sent 59.30 CNY by Mobile to a merchant
+- 206.2 d earlier: sent 51.68 CNY by Card to a merchant
+- 207.2 d earlier: sent 54.16 CNY by Cash to a merchant
+- 208.1 d earlier: sent 16.82 CNY by Mobile to a merchant
+- 208.1 d earlier: received 51.45 CNY by Mobile from a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 5.2 h earlier: sender to receiver, 270.45 CNY by Card
+Is this transaction suspicious? Answer Yes or No.","1. The receiver typically sends money, not receive it, as she makes most outgoing payments (79% to merchants) and receives fewer incoming payments (2/month, median 56 CNY), unlike the large incoming transfer from the sender 5.2 hours ago.
+2. The sender is an established, active retail merchant primarily sending funds by Card and Mobile, while the receiver mainly receives payments (mostly by Card) and rarely sends large amounts.
+3. The timing (Wednesday at 15:00) and the large transaction amount (241.65 CNY) are unusual for the receiver, who usually deals with smaller, routine payments (median 39 CNY received).",N,Y,reason 2 says receiver mainly receives (profile: 14 sent vs 2 received) and sender primarily sends (4 of 8); reason 3 calls 39 CNY the median received (it is the payment median),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2515038,"SENDER: A 24-year-old single female other with associate degree education. In a typical month this account makes 14 payments (median 30 CNY, mostly by Card) and receives 3 payments (median 69 CNY). It pays 67% of the time to merchants, mainly in Food & Beverage and Retail. It is most active between 09:00 and 12:00.
+RECEIVER: A 42-year-old married male business owner with bachelor's degree education. In a typical month this account makes 5 payments (median 64 CNY, mostly by Mobile) and receives 1 payment (median 84 CNY). It pays 71% of the time to merchants, mainly in Food & Beverage and E-commerce. It is most active between 09:00 and 12:00.
+TRANSACTION: 151.06 CNY by Cash on Saturday at 02:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 7 min earlier: sent 138.62 CNY by Cash to a person
+- 68.3 d earlier: sent 58.64 CNY by Card to a merchant
+- 68.4 d earlier: sent 53.18 CNY by Card to a person
+- 70.3 d earlier: sent 69,268.36 CNY by Cash to a merchant
+- 72.6 d earlier: sent 98.32 CNY by Transfer to a merchant
+- 75.0 d earlier: received 17.83 CHF by Card from a person
+- 75.5 d earlier: sent 55.64 CNY by Cash to a person
+- 75.5 d earlier: sent 34.60 CNY by Card to a merchant
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 7 min earlier: received 138.62 CNY by Cash from a person
+- 56 min earlier: sent 130.87 CNY by Cash to a merchant
+- 3.4 d earlier: sent 83.26 CNY by Card to a merchant
+- 3.6 d earlier: sent 81.44 CNY by Card to a merchant
+- 5.0 d earlier: sent 146.21 CNY by Card to a person
+- 232.3 d earlier: sent 86.00 CNY by Card to a person
+- 234.6 d earlier: sent 86.50 CNY by Cash to a merchant
+- 234.7 d earlier: sent 9,917.86 CNY by Card to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 7 min earlier: sender to receiver, 138.62 CNY by Cash
+Is this transaction suspicious? Answer Yes or No.","1. **Unusual Time and Day for Transaction:** The transaction occurred at 02:00 on a Saturday, which is outside the typical 09:00–12:00 active window for both accounts.
+
+2. **Cash Payment Method:** Both accounts usually transact via Card, with only rare Cash payments. The sender typically uses Card for most payments, and the receiver rarely sends Cash.
+
+3. **Direction and Recipient Type:** The sender (usually sending payments to merchants) is sending money to the receiver (who is more commonly a recipient), and the amount is relatively small compared to the receiver's usual outgoing payments.",N,Y,"reason 2: receiver is mostly Mobile not Card, Cash not rare; reason 3: receiver mostly sends (5 vs 1), and 151.06 is above the 64 median, not small",wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2519553,"SENDER: A Medium Food & Beverage merchant, Active, established 2015, registered capital 15,000,000 CNY. In a typical month it receives 97 payments (median 48 CNY) from 435 distinct payers.
+RECEIVER: A 53-year-old 2 male freelancer with graduate degree or higher education. In a typical month this account makes 8 payments (median 103 CNY, mostly by Mobile) and receives 3 payments (median 26 CNY). It pays 65% of the time to merchants, mainly in Food & Beverage and E-commerce. It is most active between 12:00 and 15:00.
+TRANSACTION: 25.80 CNY by Card on Saturday at 13:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 4 min earlier: received 380.28 CNY by Cash from a person
+- 48 min earlier: received 24.30 CNY by Cash from a person
+- 1.2 h earlier: received 9,723.98 CNY by Card from a person
+- 1.5 h earlier: received 14.87 CNY by Mobile from a person
+- 1.7 h earlier: received 5.14 CNY by Card from a person
+- 2.1 h earlier: received 198.78 CNY by Mobile from a person
+- 2.6 h earlier: received 27.81 CNY by Card from a person
+- 3.0 h earlier: received 41.90 CNY by Cash from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 5.0 h earlier: received 18.92 CNY by Card from a merchant
+- 168.2 d earlier: sent 28.10 CNY by Mobile to a person
+- 168.2 d earlier: sent 93.53 CNY by Mobile to a person
+- 168.3 d earlier: sent 507.36 CNY by Cash to a merchant
+- 169.6 d earlier: received 116.11 CNY by Card from a person
+- 171.0 d earlier: sent 134.77 CNY by Cash to a person
+- 171.2 d earlier: received 17.11 CNY by Card from a person
+- 173.1 d earlier: sent 184.74 CNY by Mobile to a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 5.0 h earlier: sender to receiver, 18.92 CNY by Card
+Is this transaction suspicious? Answer Yes or No.","1. The receiver is a freelancer who typically sends most of their payments to others, but here they are receiving a payment from a medium-sized food & beverage merchant, which is atypical for their usual recipient role.  
+2. The transaction amount (25.80 CNY) is small compared to the receiver's typical received payments (median 26 CNY, but often much higher), suggesting it may not align with their usual receiving behavior.  
+3. The receiver mainly transacts with merchants in Food & Beverage and E-commerce as a payer, but as a receiver, their typical incoming payments are usually from individuals (e.g., cash or mobile), not established merchants like the sender.",N,N,reason 2 calls 25.80 small vs median 26 and invents 'often much higher'; reasons 1 and 3 describe ordinary receiving,wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2550620,"SENDER: A 31-year-old single male freelancer with graduate degree or higher education. In a typical month this account makes 1 payment (median 4 CNY, mostly by Card) and receives 1 payment (median 5 CNY). It pays 100% of the time to merchants, mainly in Food & Beverage. It is most active between 09:00 and 12:00.
+RECEIVER: A Small Food & Beverage merchant, Active, established 2021, registered capital 2,000,000 CNY. In a typical month it makes 1 outgoing payment (median 33 CNY).
+TRANSACTION: 446.58 CNY by Card on Wednesday at 19:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 3.1 h earlier: sent 362.98 CNY by Cash to a merchant
+- 4.1 d earlier: sent 229.12 CNY by Card to a person
+- 4.4 d earlier: sent 162.95 CNY by Cash to a person
+- 191.4 d earlier: received 5.49 CNY by Card from a merchant
+- 191.4 d earlier: sent 4.37 CNY by Card to a merchant
+- 191.5 d earlier: sent 4.46 CNY by Card to a merchant
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 3.1 h earlier: received 362.98 CNY by Cash from a person
+- 4.2 h earlier: received 82.30 CNY by Cash from a person
+- 8.6 h earlier: received 29.37 CNY by Cash from a person
+- 8.8 h earlier: received 13.94 CNY by Transfer from a person
+- 24.8 h earlier: received 165.65 CNY by Mobile from a person
+- 26.2 h earlier: received 46.29 CNY by Card from a person
+- 29.4 h earlier: received 699.99 CNY by Transfer from a person
+- 29.5 h earlier: received 44.88 CNY by Transfer from a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 3.1 h earlier: sender to receiver, 362.98 CNY by Cash
+Is this transaction suspicious? Answer Yes or No.","1. The sender typically sends small payments (median 4 CNY) to merchants, but here they are sending a large amount (446.58 CNY) to a small Food & Beverage merchant, which is much higher than their usual transaction size.  
+2. The sender usually makes outgoing payments to merchants in the Food & Beverage category, but their last payment to a merchant was only 4.37 CNY (4.5 months ago), suggesting this is an unusually large transaction for them.  
+3. The receiver is a small, established F&B merchant, but the sender's previous transactions with this merchant (or similar small merchants) have been much smaller, making this payment out of character for the sender's typical behavior.",N,Y,reason 2 says last merchant payment was 4.37 CNY 4.5 months ago (it was 362.98 CNY Cash 3.1 h earlier); reason 3 says earlier payments to this merchant were much smaller (prior was 362.98),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2553167,"SENDER: A Medium Food & Beverage merchant, Active, established 2018, registered capital 15,000,000 CNY.
+RECEIVER: A 45-year-old married female 8 with bachelor's degree education. In a typical month this account makes 7 payments (median 228 CNY, mostly by Transfer) and receives 2 payments (median 70 CNY). It pays 69% of the time to merchants, mainly in Food & Beverage and E-commerce. It is most active between 09:00 and 12:00.
+TRANSACTION: 371.50 CNY by Cash on Thursday at 08:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 6.8 h earlier: sent 334.01 CNY by Cash to a person
+- 8.1 h earlier: received 13.52 AUD by Transfer from a person
+- 12.8 h earlier: received 101.13 CNY by Mobile from a person
+- 13.0 h earlier: received 53,711.48 CNY by Mobile from a person
+- 14.6 h earlier: received 24.42 CNY by Cash from a person
+- 17.6 h earlier: received 9.17 CNY by Card from a person
+- 19.1 h earlier: received 47.55 CNY by Card from a person
+- 19.6 h earlier: received 49.20 CNY by Mobile from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 6.8 h earlier: received 334.01 CNY by Cash from a merchant
+- 169.9 d earlier: received 4.05 CNY by Transfer from a person
+- 171.3 d earlier: sent 30.50 CNY by Mobile to a person
+- 172.4 d earlier: sent 435.67 CNY by Card to a merchant
+- 172.9 d earlier: sent 58.47 CNY by Mobile to a person
+- 173.5 d earlier: received 218.03 CNY by Cash from a person
+- 175.4 d earlier: sent 266.14 CNY by Transfer to a merchant
+- 180.0 d earlier: sent 122.70 CNY by Cash to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 6.8 h earlier: sender to receiver, 334.01 CNY by Cash
+Is this transaction suspicious? Answer Yes or No.","1. The receiver is primarily a recipient of payments (median 70 CNY received), but this transaction involves her sending 371.50 CNY by Cash, which is unusual for her typical outgoing pattern (she usually pays, not sends, and rarely sends large amounts).
+2. The receiver's recent transactions mostly involve sending money (to persons or merchants), not receiving, which contrasts with the incoming nature of this transaction.
+3. The timing (Thursday at 08:00) is outside her typical active window (09:00–12:00), making the transaction atypical for her schedule.",N,Y,reason 1 says receiver is primarily a recipient (7 payments vs 2 received) and that she is sending 371.50 (she is receiving),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2581775,"SENDER: A Medium Food & Beverage merchant, Active, established 2016, registered capital 18,000,000 CNY.
+RECEIVER: A 28-year-old single male blue-collar worker with bachelor's degree education. In a typical month this account makes 3 payments (median 69 CNY, mostly by Card) and receives 1 payment (median 118 CNY). It pays 74% of the time to merchants, mainly in Food & Beverage and Retail. It is most active between 12:00 and 15:00.
+TRANSACTION: 24.82 CNY by Mobile on Sunday at 10:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 55 min earlier: received 31.37 CNY by Cash from a person
+- 2.4 h earlier: received 10.41 CNY by Card from a person
+- 3.5 h earlier: received 91.74 CNY by Mobile from a person
+- 3.6 h earlier: sent 21.98 CNY by Mobile to a person
+- 3.9 h earlier: received 60.50 CNY by Transfer from a person
+- 4.1 h earlier: received 38.47 CNY by Cash from a person
+- 7.5 h earlier: received 37.41 CNY by Cash from a person
+- 8.1 h earlier: received 12.87 CNY by Mobile from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 3.6 h earlier: received 21.98 CNY by Mobile from a merchant
+- 28.6 d earlier: sent 257.94 CNY by Card to a merchant
+- 30.1 d earlier: received 20.49 CNY by Mobile from a person
+- 31.8 d earlier: received 615.59 CNY by Transfer from a person
+- 32.0 d earlier: received 372.66 CNY by Mobile from a person
+- 32.9 d earlier: sent 19.19 CNY by Transfer to a merchant
+- 35.0 d earlier: sent 38.50 CNY by Card to a merchant
+- 36.6 d earlier: sent 24.57 CNY by Card to a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 3
+- 3.6 h earlier: sender to receiver, 21.98 CNY by Mobile
+- 32.9 d earlier: receiver to sender, 19.19 CNY by Transfer
+- 44.3 d earlier: receiver to sender, 52.66 CNY by Mobile
+Is this transaction suspicious? Answer Yes or No.","1. The receiver is a blue-collar worker with low typical transaction volumes and infrequent payments, but this transaction is a relatively large outgoing payment (24.82 CNY) at an unusual time (Sunday at 10:00), outside the receiver's usual active window (12:00–15:00).
+2. The sender is a well-established Food & Beverage merchant who typically sends small payments to other merchants, but this transaction is a payment to a personal account (receiver), which is atypical for their usual merchant-to-merchant pattern.
+3. The receiver's recent transactions show rare large inflows (e.g., 615.59 CNY by Transfer 31.8 days ago) and mostly outgoing small payments, making a sudden moderate outgoing payment to a personal account unusual for their account behavior.",N,N,reasons 1 and 3 treat it as an outgoing payment by the receiver (it is incoming) and 24.82 as large (median 69); reason 2 says sender usually pays merchants (it mostly receives from persons),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2631293,"SENDER: A 42-year-old married male retired with bachelor's degree education. In a typical month this account makes 9 payments (median 114 CNY, mostly by Mobile) and receives 2 payments (median 102 CNY). It pays 75% of the time to merchants, mainly in E-commerce and Food & Beverage. It is most active between 12:00 and 15:00.
+RECEIVER: A 42-year-old married male blue-collar worker with associate degree education. In a typical month this account makes 6 payments (median 76 CNY, mostly by Mobile) and receives 1 payment (median 137 CNY). It pays 76% of the time to merchants, mainly in E-commerce and Food & Beverage. It is most active between 12:00 and 15:00.
+TRANSACTION: 52.59 CNY by Card on Friday at 16:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 2.6 h earlier: sent 37.97 CNY by Card to a person
+- 256.1 d earlier: sent 294.31 CNY by Card to a merchant
+- 256.2 d earlier: sent 124.05 CNY by Card to a merchant
+- 256.4 d earlier: sent 253.42 CNY by Card to a merchant
+- 257.1 d earlier: sent 57.10 CNY by Cash to a person
+- 258.2 d earlier: sent 130.48 CNY by Card to a merchant
+- 258.4 d earlier: sent 145.24 CNY by Card to a merchant
+- 259.2 d earlier: sent 97.03 CNY by Transfer to a merchant
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 2.6 h earlier: received 37.97 CNY by Card from a person
+- 288.7 d earlier: sent 229.15 CNY by Mobile to a merchant
+- 289.1 d earlier: sent 6,600.84 CNY by Transfer to a merchant
+- 289.1 d earlier: sent 84.73 CNY by Mobile to a merchant
+- 289.9 d earlier: sent 6.97 USD by Mobile to a person
+- 289.9 d earlier: sent 51.96 CNY by Mobile to a merchant
+- 290.0 d earlier: sent 117.92 CNY by Mobile to a person
+- 290.2 d earlier: sent 34.41 CNY by Cash to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 2
+- 2.6 h earlier: sender to receiver, 37.97 CNY by Card
+- 307.5 d earlier: sender to receiver, 224.70 CNY by Transfer
+Is this transaction suspicious? Answer Yes or No.","1. **Unusual Payment Direction and Amount:** The transaction is sent from the receiver (blue-collar worker) to the sender (retired, high-value payer), which is atypical given the sender usually initiates payments to merchants and the receiver usually receives payments.
+
+2. **High Value for the Receiver:** The amount (52.59 CNY) is relatively high for the receiver's typical outgoing payments (median 76 CNY sent, but usually receiving much less), and the receiver's recent transactions show more frequent small payments than large outgoing transfers.
+
+3. **Timing Outside Usual Active Window (for Receiver):** The transaction occurred at 16:00, outside the receiver's typical active window of 12:00–15:00, suggesting it may be out of character for their usual behavior.",N,Y,reason 1 reverses direction and says receiver usually receives (6 payments vs 1 received); reason 2 calls 52.59 high vs 76 median sent,wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2635951,"SENDER: A 38-year-old married male white-collar worker with associate degree education.
+RECEIVER: A Medium Food & Beverage merchant, Active, established 2017, registered capital 18,500,000 CNY. In a typical month it receives 447 payments (median 57 CNY) from 1348 distinct payers.
+TRANSACTION: 155.67 CNY by Card on Saturday at 09:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 2.1 h earlier: sent 124.00 CNY by Card to a merchant
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 48 min earlier: received 48.98 CNY by Card from a person
+- 1.4 h earlier: received 59.20 CNY by Card from a person
+- 2.1 h earlier: received 124.00 CNY by Card from a person
+- 5.5 h earlier: received 50.11 CNY by Card from a person
+- 9.8 h earlier: received 95.95 CNY by Card from a person
+- 16.2 h earlier: received 61.04 CNY by Card from a person
+- 17.8 h earlier: received 79.70 CNY by Card from a person
+- 22.6 h earlier: received 89.58 CNY by Card from a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 2.1 h earlier: sender to receiver, 124.00 CNY by Card
+Is this transaction suspicious? Answer Yes or No.","1. The sender recently sent exactly 124.00 CNY to this receiver (2.1 h ago), and now sends another relatively large amount (155.67 CNY), suggesting a pattern of frequent large payments from the sender to the receiver.  
+2. The receiver typically processes small, frequent payments (median 57 CNY), but this transaction is significantly higher than the usual transaction size.  
+3. The timing of the previous large transaction (2.1 h ago) and this one (only 1.5 h after the previous) indicates a clustering of large payments from the sender to the receiver.",Y,Y,,wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2658670,"SENDER: A Medium Food & Beverage merchant, Active, established 2017, registered capital 15,000,000 CNY.
+RECEIVER: A Medium Food & Beverage merchant, Active, established 2015, registered capital 28,000,000 CNY. In a typical month it receives 10 payments (median 41 CNY) from 68 distinct payers.
+TRANSACTION: 72,888.13 CNY by Mobile on Tuesday at 13:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 27 min earlier: received 61.52 CNY by Transfer from a person
+- 1.0 h earlier: received 52.41 CNY by Cash from a person
+- 1.2 h earlier: received 43.22 CNY by Transfer from a person
+- 1.9 h earlier: sent 70.76 CNY by Card to a merchant
+- 3.6 h earlier: received 60.51 CNY by Mobile from a person
+- 6.6 h earlier: received 18.19 CNY by Transfer from a person
+- 11.6 h earlier: received 2.49 CNY by Card from a person
+- 12.9 h earlier: received 229.42 CNY by Card from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 1.3 h earlier: received 15.20 CNY by Cash from a person
+- 1.9 h earlier: received 70.76 CNY by Card from a merchant
+- 3.9 h earlier: received 4.43 CNY by Mobile from a person
+- 4.5 h earlier: received 407.64 CNY by Mobile from a person
+- 4.6 h earlier: received 96.09 CNY by Mobile from a person
+- 6.0 h earlier: received 155.39 CNY by Card from a person
+- 8.4 h earlier: received 119.80 CNY by Card from a person
+- 8.8 h earlier: received 107.94 CNY by Card from a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 1.9 h earlier: sender to receiver, 70.76 CNY by Card
+Is this transaction suspicious? Answer Yes or No.","1. The receiver, with a much higher registered capital (28M CNY) than the sender (15M CNY), typically receives much larger, occasional payments (median 41 CNY from 68 payers), but this transaction is unusually large for the sender relative to their usual small incoming payments.
+
+2. The receiver frequently receives large payments via Mobile (e.g., 407.64 CNY, 96.09 CNY), but the sender's recent history shows mostly small incoming payments (median 41 CNY), making this 72.888.13 CNY transfer atypical for the sender's pattern.
+
+3. The direction and amount are reversed from their recent transaction: 1.9 hours earlier, the sender sent 70.76 CNY to the receiver by Card, but now the receiver is sending a much larger sum to the sender, which is inconsistent with their typical transaction behavior.",N,Y,reason 3 says receiver is sending to the sender (direction is sender to receiver); reason 2 attributes the 41 CNY median to the sender (it is the receiver's),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2660019,"SENDER: A 42-year-old married male retired with associate degree education. In a typical month this account makes 10 payments (median 94 CNY, mostly by Mobile) and receives 3 payments (median 64 CNY). It pays 73% of the time to merchants, mainly in Food & Beverage and E-commerce. It is most active between 15:00 and 18:00.
+RECEIVER: A 31-year-old married male retired with graduate degree or higher education. In a typical month this account makes 5 payments (median 181 CNY, mostly by Transfer) and receives 1 payment (median 58 CNY). It pays 82% of the time to merchants, mainly in Food & Beverage and Retail. It is most active between 12:00 and 15:00.
+TRANSACTION: 26.51 CNY by Cash on Tuesday at 16:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 6.1 h earlier: sent 39.93 CNY by Cash to a person
+- 274.0 d earlier: sent 100.37 CNY by Mobile to a merchant
+- 274.2 d earlier: sent 28.02 CAD by Transfer to a person
+- 274.2 d earlier: sent 107.43 CNY by Card to a merchant
+- 276.2 d earlier: received 91.84 CNY by Card from a person
+- 276.3 d earlier: sent 30.65 CNY by Mobile to a person
+- 276.5 d earlier: sent 50.60 CNY by Card to a merchant
+- 277.0 d earlier: received 11.03 CNY by Transfer from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 6.1 h earlier: received 39.93 CNY by Cash from a person
+- 46.0 d earlier: received 13.34 CNY by Mobile from a person
+- 46.0 d earlier: received 12.17 CNY by Mobile from a person
+- 46.2 d earlier: sent 335.32 CNY by Card to a person
+- 47.1 d earlier: sent 23.54 CNY by Mobile to a person
+- 49.8 d earlier: sent 116.87 CNY by Card to a merchant
+- 49.9 d earlier: sent 70.03 CAD by Cash to a merchant
+- 50.1 d earlier: sent 82.62 CNY by Mobile to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 6.1 h earlier: sender to receiver, 39.93 CNY by Cash
+Is this transaction suspicious? Answer Yes or No.","1. The sender typically sends money to merchants (especially Food & Beverage and E-commerce), but this transaction is a small cash payment to a person, which is atypical for this account.  
+2. The receiver usually receives larger incoming payments (median 181 CNY) and sends large payments to merchants, but here the receiver is sending a small amount to a person, which is unusual for this account.  
+3. Both accounts are retired individuals with established payment patterns; the timing (Tuesday at 16:00) and transaction method (Cash) do not match their usual activity windows or preferred payment types.",N,Y,reason 2 says receiver's median 181 is incoming (it is payments made) and that receiver is sending (it receives); reason 3 says 16:00 is outside sender's window (15:00-18:00),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2667776,"SENDER: A Medium Food & Beverage merchant, Active, established 2018, registered capital 15,000,000 CNY. In a typical month it receives 450 payments (median 65 CNY) from 1230 distinct payers.
+RECEIVER: A Medium Food & Beverage merchant, Active, established 2016, registered capital 12,000,000 CNY. In a typical month it receives 165 payments (median 56 CNY) from 675 distinct payers.
+TRANSACTION: 77.50 CNY by Cash on Thursday at 05:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 6.2 h earlier: sent 92.51 CNY by Cash to a merchant
+- 198.5 d earlier: received 34.10 CNY by Transfer from a person
+- 198.6 d earlier: received 77.76 CNY by Card from a person
+- 198.6 d earlier: received 10.01 CNY by Transfer from a person
+- 198.6 d earlier: received 6.80 GBP by Transfer from a person
+- 198.6 d earlier: received 58.85 CNY by Cash from a person
+- 198.9 d earlier: received 30.67 CNY by Card from a person
+- 199.4 d earlier: received 16.47 CNY by Mobile from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 6.2 h earlier: received 92.51 CNY by Cash from a merchant
+- 40.3 d earlier: received 10.17 CNY by Card from a person
+- 40.4 d earlier: received 729.92 CNY by Mobile from a person
+- 40.4 d earlier: received 21.64 CNY by Mobile from a person
+- 40.4 d earlier: received 61.33 CNY by Mobile from a person
+- 40.4 d earlier: received 27,687.66 CNY by Card from a person
+- 40.4 d earlier: received 250.66 CNY by Card from a person
+- 40.5 d earlier: received 662.82 CNY by Card from a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 6.2 h earlier: sender to receiver, 92.51 CNY by Cash
+Is this transaction suspicious? Answer Yes or No.","1. **Unusually High Amount for Sender's Typical Payments:**  
+   The transaction amount of 77.50 CNY is much higher than the sender's median payment of 65 CNY to 1230 payers in a month.
+
+2. **Uncharacteristic Payment Method for Both Parties:**  
+   Both the sender and receiver typically receive payments via card or mobile, but this transaction is received via Cash, which is less common for both based on their transaction histories.
+
+3. **Timing and Reciprocity Pattern:**  
+   The sender frequently sends large cash payments to merchants (including to this receiver 6.2 hours earlier for 92.51 CNY), but receiving a large cash payment at the same time from a customer is unusual given the receiver's typical smaller and more varied payment methods.",N,N,"reason 1: 65 is the median received, and 77.50 is not 'much higher'; reason 3 invents 'frequently sends large cash payments' (one 92.51 send)",wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2682952,"SENDER: A Medium Food & Beverage merchant, Active, established 2015, registered capital 28,000,000 CNY. In a typical month it receives 10 payments (median 41 CNY) from 68 distinct payers.
+RECEIVER: A 62-year-old married male other with associate degree education. In a typical month this account makes 4 payments (median 80 CNY, mostly by Card) and receives 2 payments (median 30 CNY). It pays 77% of the time to merchants, mainly in Food & Beverage and Manufacturing. It is most active between 09:00 and 12:00.
+TRANSACTION: 113.58 CNY by Mobile on Friday at 21:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 4.2 h earlier: received 29.02 CNY by Mobile from a person
+- 5.7 h earlier: received 186.23 CNY by Card from a person
+- 5.8 h earlier: sent 108.39 CNY by Mobile to a person
+- 6.7 h earlier: received 9.49 CAD by Transfer from a person
+- 7.8 h earlier: received 2.52 CNY by Transfer from a person
+- 13.0 h earlier: received 17.61 CNY by Card from a person
+- 14.2 h earlier: received 128.23 CNY by Cash from a person
+- 14.5 h earlier: received 189.74 CNY by Transfer from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 5.8 h earlier: received 108.39 CNY by Mobile from a merchant
+- 33.4 h earlier: sent 111.02 CNY by Card to a person
+- 54.3 d earlier: sent 24.73 CNY by Card to a merchant
+- 56.1 d earlier: sent 46.37 CNY by Transfer to a person
+- 57.2 d earlier: sent 116.82 CNY by Cash to a merchant
+- 58.1 d earlier: sent 86.12 CNY by Card to a merchant
+- 58.5 d earlier: sent 97.73 CNY by Transfer to a merchant
+- 60.1 d earlier: sent 102.79 CNY by Card to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 5.8 h earlier: sender to receiver, 108.39 CNY by Mobile
+Is this transaction suspicious? Answer Yes or No.","1. The receiver is primarily a payer to merchants (mainly Food & Beverage and Manufacturing), but here they are the recipient of a payment, which is less typical for their usual role.  
+2. The transaction amount (113.58 CNY) is higher than the receiver's median received payment (30 CNY).  
+3. The receiver's recent transactions are almost exclusively outgoing (payments), with very few incoming payments in the last 8 days.",Y,Y,,wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2684604,"SENDER: A 68-year-old married female blue-collar worker with bachelor's degree education. In a typical month this account makes 4 payments (median 101 CNY, mostly by Cash) and receives 3 payments (median 76 CNY). It pays 90% of the time to merchants, mainly in Food & Beverage and Retail. It is most active between 15:00 and 18:00.
+RECEIVER: A 52-year-old married male 8 with below high school education.
+TRANSACTION: 8.62 CNY by Card on Saturday at 08:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 7 min earlier: sent 8.16 CNY by Card to a person
+- 100.2 d earlier: received 30.44 CNY by Card from a person
+- 101.0 d earlier: sent 20.52 CNY by Card to a merchant
+- 101.4 d earlier: received 0.91 CNY by Card from a person
+- 102.9 d earlier: received 20.77 CNY by Card from a person
+- 105.5 d earlier: received 16.37 CAD by Card from a person
+- 110.6 d earlier: sent 63.47 CNY by Cash to a person
+- 110.7 d earlier: received 75.97 CNY by Card from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 7 min earlier: received 8.16 CNY by Card from a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 7 min earlier: sender to receiver, 8.16 CNY by Card
+Is this transaction suspicious? Answer Yes or No.","1. **Unusual Time of Day for Sender:** The transaction occurred at 08:00 on a Saturday, which is outside the sender's typical active window (15:00–18:00).
+2. **Atypical Payment Recipient:** The receiver has below-high-school education and mainly receives payments, making it less typical for the sender to send money to this account.
+3. **Sudden Small Card Payment:** The amount (8.62 CNY) and method (Card) is small and not consistent with the sender's usual larger, Cash-based payments to merchants.",N,Y,"reason 2 says receiver mainly receives payments (only 1 transaction in history, no profile)",wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2736862,"SENDER: A Medium Food & Beverage merchant, Active, established 2016, registered capital 25,000,000 CNY.
+RECEIVER: A 44-year-old married male freelancer with bachelor's degree education. In a typical month this account makes 2 payments (median 166 CNY, mostly by Card) and receives 1 payment (median 96 CNY). It pays 45% of the time to merchants, mainly in Food & Beverage. It is most active between 06:00 and 09:00.
+TRANSACTION: 347.78 CNY by Transfer on Friday at 15:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 23 min earlier: received 29.50 CNY by Mobile from a person
+- 1.7 h earlier: sent 65.87 CNY by Cash to a person
+- 2.0 h earlier: received 1.08 CNY by Mobile from a person
+- 3.2 h earlier: sent 412.84 CNY by Cash to a person
+- 3.2 h earlier: sent 396.23 CNY by Cash to a person
+- 3.5 h earlier: received 79.87 CNY by Transfer from a person
+- 4.7 h earlier: received 6.55 CNY by Transfer from a person
+- 4.9 h earlier: sent 53.32 CNY by Cash to a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 5.3 h earlier: received 300.25 CNY by Transfer from a merchant
+- 40.0 h earlier: sent 60.83 CNY by Card to a person
+- 5.2 d earlier: sent 7.54 CNY by Card to a person
+- 21.0 d earlier: sent 12.88 CNY by Mobile to a merchant
+- 21.0 d earlier: sent 208.41 CNY by Card to a merchant
+- 21.2 d earlier: received 34,876.01 CNY by Cash from a person
+- 21.7 d earlier: received 71.43 CNY by Card from a person
+- 22.2 d earlier: received 45.32 CNY by Cash from a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 5.3 h earlier: sender to receiver, 300.25 CNY by Transfer
+Is this transaction suspicious? Answer Yes or No.","1. The receiver is a freelancer with low typical transaction volumes and mainly sends/receives small payments, unlike the large, frequent outgoing payments (412.84 CNY and 396.23 CNY by cash) made by the sender in their recent history.  
+2. The receiver usually receives payments from merchants (e.g., 300.25 CNY from a merchant 5.3 hours ago), but this transaction is the sender sending money to the receiver, which is atypical for the receiver's pattern.  
+3. The transaction amount (347.78 CNY) is unusually high for the receiver, who typically receives median amounts of 96 CNY and sends small amounts as a recipient.",Y,Y,,wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2739068,"SENDER: A Medium Food & Beverage merchant, Active, established 2016, registered capital 25,000,000 CNY.
+RECEIVER: A 33-year-old married female retired with graduate degree or higher education. In a typical month this account makes 7 payments (median 134 CNY, mostly by Transfer) and receives 3 payments (median 26 CNY). It pays 74% of the time to merchants, mainly in Food & Beverage and E-commerce. It is most active between 15:00 and 18:00.
+TRANSACTION: 78.54 CNY by Mobile on Friday at 19:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 37 min earlier: received 4.48 CNY by Card from a person
+- 1.4 h earlier: sent 64.42 CNY by Cash to a person
+- 2.9 h earlier: received 363.71 CNY by Transfer from a person
+- 3.5 h earlier: received 28.80 CNY by Transfer from a person
+- 3.8 h earlier: sent 347.78 CNY by Transfer to a person
+- 4.2 h earlier: received 29.50 CNY by Mobile from a person
+- 5.5 h earlier: sent 65.87 CNY by Cash to a person
+- 5.8 h earlier: received 1.08 CNY by Mobile from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 180.6 d earlier: received 20.27 CNY by Card from a person
+- 183.2 d earlier: sent 101.32 CNY by Mobile to a person
+- 185.1 d earlier: sent 12.78 CNY by Transfer to a merchant
+- 185.4 d earlier: sent 203.85 CNY by Cash to a merchant
+- 185.7 d earlier: sent 129.32 CNY by Card to a merchant
+- 186.1 d earlier: sent 371.62 CNY by Mobile to a merchant
+- 187.1 d earlier: sent 348.16 CNY by Card to a person
+- 187.1 d earlier: received 7.35 CNY by Mobile from a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 0
+Is this transaction suspicious? Answer Yes or No.","1. The receiver is a retired individual with a typical low outgoing payment volume (mostly sending to merchants), but this transaction is a small outgoing payment (78.54 CNY sent by Mobile), which is atypical for their usual pattern of mostly receiving payments.
+
+2. The receiver's recent transactions show almost exclusively outgoing payments to merchants or people, with only one very recent incoming Mobile payment, making a large incoming payment from a merchant (the sender) unusual for their behavior.
+
+3. The sender is a typical active Food & Beverage merchant who frequently sends money to other merchants, but the receiver is not known to be a business or customer of the sender, making the transaction direction and recipient type inconsistent with both parties' usual activities.",N,Y,reason 1 calls 78.54 an outgoing payment by the receiver and says she mostly receives (profile: 7 payments vs 3 received),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2754331,"SENDER: A Medium Food & Beverage merchant, Active, established 2016, registered capital 25,000,000 CNY.
+RECEIVER: A 71-year-old 2 female 9 with high school education. In a typical month this account makes 5 payments (median 53 CNY, mostly by Transfer) and receives 2 payments (median 71 CNY). It pays 83% of the time to merchants, mainly in E-commerce and Food & Beverage. It is most active between 15:00 and 18:00.
+TRANSACTION: 37.55 CNY by Transfer on Sunday at 15:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 1.4 h earlier: received 46.63 CNY by Card from a person
+- 1.7 h earlier: sent 42.20 CNY by Transfer to a person
+- 1.7 h earlier: received 28.25 CNY by Mobile from a person
+- 4.1 h earlier: received 173.20 CNY by Mobile from a person
+- 4.2 h earlier: received 18.21 CNY by Mobile from a person
+- 4.4 h earlier: received 245.04 CNY by Card from a person
+- 4.9 h earlier: received 12.96 CNY by Mobile from a person
+- 7.5 h earlier: received 0.14 AUD by Card from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 1.7 h earlier: received 42.20 CNY by Transfer from a merchant
+- 7.7 d earlier: received 20.13 CNY by Cash from a person
+- 212.7 d earlier: sent 21.65 CNY by Cash to a merchant
+- 213.0 d earlier: sent 37.92 CNY by Cash to a merchant
+- 215.1 d earlier: sent 180.12 CNY by Card to a merchant
+- 225.1 d earlier: received 70.97 CNY by Cash from a person
+- 226.8 d earlier: sent 437.34 CNY by Transfer to a merchant
+- 234.3 d earlier: received 41.98 CNY by Mobile from a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 1.7 h earlier: sender to receiver, 42.20 CNY by Transfer
+Is this transaction suspicious? Answer Yes or No.","1. The receiver is an elderly individual with limited education and a transaction pattern typical of a consumer (receiving more than sending, mainly from merchants), while the sender is a merchant actively sending payments, especially to other merchants.
+2. The receiver's recent transactions are mostly receiving payments (from merchants or persons), whereas the sender's recent transactions show a mix but a higher frequency of sending.
+3. The timing (Sunday at 15:00) aligns with the receiver's typical active hours, but the unusual large outgoing transfer from a merchant to this account is atypical for the receiver's established pattern of receiving rather than sending significant funds.",N,N,reason 1 says receiver receives more than sends (5 payments vs 2) and mainly from merchants (1 of 4); reason 3 calls 37.55 a large outgoing transfer,wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2767302,"SENDER: A 61-year-old married female unemployed with bachelor's degree education. In a typical month this account makes 1 payment (median 106 CNY, mostly by Mobile) and receives 1 payment (median 314 CNY). It pays 50% of the time to merchants, mainly in Food & Beverage. It is most active between 12:00 and 15:00.
+RECEIVER: A Large Manufacturing merchant, Active, established 2008, registered capital 125,000,000 CNY.
+TRANSACTION: 28.80 CNY by Cash on Tuesday at 21:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 3.1 h earlier: sent 27.54 CNY by Cash to a merchant
+- 32.5 d earlier: sent 31.14 CNY by Mobile to a person
+- 36.5 d earlier: received 191.87 CNY by Cash from a person
+- 37.7 d earlier: sent 51.66 CNY by Transfer to a merchant
+- 43.2 d earlier: sent 90.73 CNY by Card to a merchant
+- 46.1 d earlier: sent 15.81 CNY by Transfer to a person
+- 46.3 d earlier: received 46.58 CNY by Cash from a person
+- 46.3 d earlier: sent 53.60 CNY by Mobile to a merchant
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 3.1 h earlier: received 27.54 CNY by Cash from a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 3.1 h earlier: sender to receiver, 27.54 CNY by Cash
+Is this transaction suspicious? Answer Yes or No.","1. **Unusual Time of Day:** The transaction occurred at 21:00 (9 PM), outside the sender's typical active window (12:00–15:00).
+2. **Atypical Payment Method:** The transaction was made by Cash, whereas the sender usually transacts via Mobile and the receiver is a merchant that typically receives electronic payments.
+3. **Low Amount and Recipient Type:** The amount (28.80 CNY) is low compared to the sender's median payments and the receiver is a large manufacturing merchant that usually receives much larger, electronic payments.",N,Y,reasons 2 and 3 invent that the receiver typically receives electronic/much larger payments (only history: 27.54 Cash),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2805965,"SENDER: A Medium Food & Beverage merchant, Active, established 2015, registered capital 15,000,000 CNY.
+RECEIVER: A 42-year-old married female retired with bachelor's degree education. In a typical month this account makes 8 payments (median 30 CNY, mostly by Card) and receives 1 payment (median 95 CNY). It pays 75% of the time to merchants, mainly in Food & Beverage and E-commerce. It is most active between 12:00 and 15:00.
+TRANSACTION: 27.34 CNY by Card on Sunday at 15:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 1.6 h earlier: received 87.46 CNY by Mobile from a person
+- 2.1 h earlier: sent 33.31 CNY by Card to a person
+- 2.4 h earlier: received 122.04 CNY by Transfer from a person
+- 3.2 h earlier: received 9.86 CNY by Transfer from a person
+- 3.8 h earlier: received 17.19 CNY by Card from a person
+- 4.6 h earlier: received 5,069.06 CNY by Cash from a person
+- 5.3 h earlier: received 22.76 CNY by Mobile from a person
+- 7.9 h earlier: received 93.12 CNY by Mobile from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 2.1 h earlier: received 33.31 CNY by Card from a merchant
+- 46.7 h earlier: sent 92.37 CNY by Card to a person
+- 2.4 d earlier: received 70.44 CNY by Card from a person
+- 6.7 d earlier: sent 36.28 CNY by Cash to a person
+- 277.1 d earlier: sent 5.49 CNY by Cash to a merchant
+- 280.0 d earlier: sent 55.77 CNY by Transfer to a person
+- 280.7 d earlier: sent 151.98 CNY by Card to a person
+- 281.8 d earlier: sent 20.11 CNY by Transfer to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 2.1 h earlier: sender to receiver, 33.31 CNY by Card
+Is this transaction suspicious? Answer Yes or No.","1. The receiver typically receives much larger incoming payments (median 95 CNY) than the small outgoing payment she sent (27.34 CNY), which is unusual for her profile.  
+2. The receiver usually sends payments to merchants (especially Food & Beverage and E-commerce), but this transaction is her sending a small amount to a person via Card, which is atypical for her behavior.  
+3. The timing (Sunday at 15:00) falls within her usual active window, but the transaction direction (sender to receiver) is rare for her account, which mostly receives payments.",N,N,reasons 1-3 treat the receiver as the one sending 27.34 to a person (she receives it) and say she mostly receives (profile: 8 payments vs 1 received),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2828977,"SENDER: A Medium Food & Beverage merchant, Active, established 2015, registered capital 15,000,000 CNY.
+RECEIVER: A 42-year-old married male retired with bachelor's degree education. In a typical month this account makes 9 payments (median 51 CNY, mostly by Mobile) and receives 1 payment (median 83 CNY). It pays 79% of the time to merchants, mainly in Food & Beverage and E-commerce. It is most active between 15:00 and 18:00.
+TRANSACTION: 92.09 CNY by Transfer on Wednesday at 09:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 2.0 h earlier: sent 85.41 CNY by Mobile to a person
+- 2.5 h earlier: received 0.97 CNY by Card from a person
+- 2.5 h earlier: received 51.18 CNY by Mobile from a person
+- 5.3 h earlier: sent 113.98 CNY by Transfer to a person
+- 11.7 h earlier: sent 33.46 CNY by Card to a person
+- 14.3 h earlier: received 62.82 CNY by Mobile from a person
+- 16.6 h earlier: received 11.08 CNY by Cash from a person
+- 18.9 h earlier: received 253.39 CNY by Transfer from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 5.3 h earlier: received 113.98 CNY by Transfer from a merchant
+- 277.9 d earlier: sent 42.00 CNY by Card to a person
+- 278.8 d earlier: sent 1.92 CNY by Mobile to a person
+- 279.2 d earlier: sent 46.22 CNY by Cash to a merchant
+- 280.9 d earlier: sent 56.80 CNY by Transfer to a merchant
+- 281.1 d earlier: sent 32.02 CNY by Mobile to a merchant
+- 281.8 d earlier: sent 1.20 EUR by Mobile to a person
+- 282.2 d earlier: sent 9.13 CNY by Cash to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 5.3 h earlier: sender to receiver, 113.98 CNY by Transfer
+Is this transaction suspicious? Answer Yes or No.","1. The receiver is primarily a recipient of payments (makes very few outgoing payments in the last 8 transactions), but the sender sent a large amount (92.09 CNY) to the receiver via Transfer at 09:00, which is unusual for this receiver's pattern.
+2. The receiver mainly sends money to merchants (especially Food & Beverage and E-commerce) and rarely transacts with persons, but here the receiver is the recipient of a substantial transfer from a typical Food & Beverage merchant.
+3. The timing (09:00 on a weekday) and the amount (92 CNY) are higher than the receiver's typical incoming payments (median 51 CNY), suggesting it is out of character for this account.",N,Y,"reason 1 says receiver is primarily a recipient (9 payments vs 1 received); reason 3 compares 92.09 to median 51 (that is payments made, receive median is 83)",wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2846003,"SENDER: A 47-year-old married male 8 with graduate degree or higher education. In a typical month this account makes 11 payments (median 95 CNY, mostly by Mobile) and receives 4 payments (median 34 CNY). It pays 69% of the time to merchants, mainly in Food & Beverage and E-commerce. It is most active between 09:00 and 12:00.
+RECEIVER: A Small Retail merchant, Active, established 2019, registered capital 3,200,000 CNY. In a typical month it receives 410 payments (median 48 CNY) from 1265 distinct payers.
+TRANSACTION: 65.56 CNY by Mobile on Thursday at 21:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 6.0 h earlier: sent 51.70 CNY by Mobile to a merchant
+- 226.0 d earlier: sent 34.24 CNY by Transfer to a merchant
+- 226.2 d earlier: received 64.10 CNY by Cash from a person
+- 227.2 d earlier: sent 121.83 CNY by Mobile to a person
+- 228.0 d earlier: sent 182.14 CNY by Card to a merchant
+- 228.1 d earlier: received 63.50 CNY by Transfer from a person
+- 228.3 d earlier: sent 25.17 CNY by Transfer to a person
+- 228.3 d earlier: sent 21,367.63 CNY by Mobile to a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 6.0 h earlier: received 51.70 CNY by Mobile from a person
+- 146.9 d earlier: received 89.54 CNY by Transfer from a person
+- 147.0 d earlier: received 80.63 CNY by Cash from a person
+- 147.1 d earlier: received 7.97 GBP by Mobile from a person
+- 147.1 d earlier: received 61.82 CNY by Transfer from a person
+- 147.2 d earlier: received 15.40 CNY by Cash from a person
+- 147.2 d earlier: received 34.39 CNY by Transfer from a person
+- 147.2 d earlier: received 81.91 CNY by Mobile from a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 2
+- 6.0 h earlier: sender to receiver, 51.70 CNY by Mobile
+- 290.5 d earlier: sender to receiver, 239.21 CNY by Cash
+Is this transaction suspicious? Answer Yes or No.","1. **Unusual Time of Day:** The transaction occurred at 21:00 (9 PM), outside the sender's typical active window of 09:00–12:00.
+2. **Atypical Recipient Type:** The receiver is a small retail merchant, but the transaction amount (65.56 CNY) is unusually low compared to the receiver's usual median incoming payment of 48 CNY (though this alone isn't definitive, the low value is notable for a merchant).
+3. **Sender's Payment Pattern:** The sender usually pays merchants, mainly in Food & Beverage and E-commerce, but this transaction is to a merchant with a very low payment amount, differing from the higher median payments the sender typically makes.",N,Y,reason 2 says 65.56 is unusually low vs receiver's median 48 (it is higher),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2847466,"SENDER: A Medium Food & Beverage merchant, Active, established 2018, registered capital 15,000,000 CNY.
+RECEIVER: A 42-year-old married male retired with bachelor's degree education. In a typical month this account makes 2 payments (median 45 CNY, mostly by Card) and receives 1 payment (median 107 CNY). It pays 75% of the time to merchants, mainly in E-commerce and Retail. It is most active between 06:00 and 09:00.
+TRANSACTION: 195.01 CNY by Mobile on Friday at 07:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 4.2 h earlier: received 19.44 CNY by Mobile from a person
+- 6.7 h earlier: received 211.56 CNY by Mobile from a person
+- 6.8 h earlier: sent 176.57 CNY by Mobile to a person
+- 8.0 h earlier: received 178.96 CNY by Card from a person
+- 10.1 h earlier: received 129.42 CNY by Transfer from a person
+- 11.7 h earlier: received 57.29 CNY by Card from a person
+- 11.7 h earlier: received 143.38 CNY by Cash from a person
+- 12.7 h earlier: received 2.29 CNY by Mobile from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 6.8 h earlier: received 176.57 CNY by Mobile from a merchant
+- 36.2 h earlier: sent 82.21 CNY by Card to a person
+- 3.7 d earlier: received 96.23 CNY by Card from a person
+- 324.5 d earlier: sent 143.07 CNY by Card to a merchant
+- 325.0 d earlier: sent 52.46 CNY by Cash to a person
+- 325.7 d earlier: sent 24.85 CNY by Card to a merchant
+- 328.6 d earlier: received 6.95 CNY by Card from a person
+- 328.8 d earlier: sent 16.20 AUD by Mobile to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 6.8 h earlier: sender to receiver, 176.57 CNY by Mobile
+Is this transaction suspicious? Answer Yes or No.","1. The receiver typically sends most of their payments to others, but here they are receiving a relatively large transaction (195.01 CNY) from the sender, who is a typical merchant.  
+2. The receiver's usual outgoing payments are much smaller in amount (median ~107 CNY received, but mostly sending small amounts), while this incoming amount is significantly higher than their typical received median of 45 CNY.  
+3. The timing (Friday at 07:00) and the sender's merchant profile are not unusual for the receiver, but the large transaction amount and the direction (receiver being the recipient) is atypical given the receiver's usual transaction patterns.",N,Y,reason 2 says typical received median is 45 (it is 107; 45 is payment median),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2887797,"SENDER: A 52-year-old married male 8 with high school education. In a typical month this account makes 5 payments (median 60 CNY, mostly by Card) and receives 1 payment (median 42 CNY). It pays 82% of the time to merchants, mainly in Food & Beverage and Retail. It is most active between 09:00 and 12:00.
+RECEIVER: A 19-year-old single female white-collar worker with high school education. In a typical month this account makes 10 payments (median 23 CNY, mostly by Mobile) and receives 1 payment (median 66 CNY). It pays 78% of the time to merchants, mainly in Food & Beverage and Manufacturing. It is most active between 09:00 and 12:00.
+TRANSACTION: 138.55 CNY by Mobile on Tuesday at 10:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 4.3 h earlier: sent 141.34 CNY by Mobile to a person
+- 79.0 d earlier: sent 16.36 CNY by Cash to a merchant
+- 79.0 d earlier: sent 35.36 CNY by Transfer to a merchant
+- 79.4 d earlier: sent 67.23 CNY by Mobile to a merchant
+- 80.8 d earlier: sent 11.98 CNY by Cash to a merchant
+- 80.9 d earlier: sent 43.18 CNY by Mobile to a person
+- 80.9 d earlier: received 115.99 CNY by Card from a person
+- 82.1 d earlier: sent 20.63 CNY by Card to a merchant
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 4.3 h earlier: received 141.34 CNY by Mobile from a person
+- 84.6 d earlier: sent 63.44 CNY by Card to a person
+- 84.7 d earlier: sent 19.04 CNY by Cash to a merchant
+- 84.8 d earlier: received 15,531.41 CNY by Mobile from a person
+- 85.9 d earlier: sent 21.09 CNY by Transfer to a merchant
+- 86.4 d earlier: sent 35.69 CNY by Mobile to a merchant
+- 87.9 d earlier: received 8.09 CNY by Cash from a person
+- 88.1 d earlier: sent 8,015.35 CNY by Cash to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 4.3 h earlier: sender to receiver, 141.34 CNY by Mobile
+Is this transaction suspicious? Answer Yes or No.","1. **Unusual Recipient Type:** The receiver is a 19-year-old single female white-collar worker, whereas the sender is a 52-year-old married male with a much lower typical outgoing payment volume and different payment methods (mostly Card vs. mostly Mobile for the receiver).
+
+2. **Large and Uncharacteristic Payment Amount:** The transaction amount (138.55 CNY) is significantly higher than the sender's typical payment median (60 CNY) and the receiver's typical outgoing payments (median 23 CNY), suggesting it is out of character for both accounts.
+
+3. **Timing and Method Inconsistency:** The transaction occurred by Mobile at 10:00, which is within both parties' typical active hours, but the sender's previous transaction to this receiver was only 4.3 hours earlier by Mobile (a large transfer), while the receiver's recent transactions show receiving large sums from others but rarely sending such large amounts. This pattern is inconsistent with the established norms for both accounts.",Y,Y,,wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2893534,"SENDER: A Medium Food & Beverage merchant, Active, established 2015, registered capital 18,000,000 CNY.
+RECEIVER: A 50-year-old 2 male student with high school education. In a typical month this account makes 6 payments (median 40 CNY, mostly by Mobile) and receives 1 payment (median 25 CNY). It pays 72% of the time to merchants, mainly in Food & Beverage and Manufacturing. It is most active between 15:00 and 18:00.
+TRANSACTION: 14.53 CNY by Card on Tuesday at 21:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 1.4 h earlier: received 15.81 EUR by Transfer from a person
+- 3.6 h earlier: sent 22.97 CNY by Card to a person
+- 4.0 h earlier: received 27.29 CNY by Card from a person
+- 6.2 h earlier: received 12.65 CNY by Card from a person
+- 7.2 h earlier: received 33.10 CNY by Mobile from a person
+- 10.7 h earlier: received 273.54 CNY by Mobile from a person
+- 11.4 h earlier: received 186.98 CNY by Mobile from a person
+- 21.9 h earlier: received 82.31 CNY by Mobile from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 3.6 h earlier: received 22.97 CNY by Card from a merchant
+- 72.7 d earlier: sent 48.28 CNY by Mobile to a merchant
+- 73.4 d earlier: sent 62.42 CNY by Mobile to a merchant
+- 74.2 d earlier: sent 40.94 CNY by Mobile to a merchant
+- 74.5 d earlier: sent 6.25 CNY by Transfer to a person
+- 75.9 d earlier: sent 30.40 CNY by Card to a person
+- 76.5 d earlier: sent 30.67 CNY by Mobile to a merchant
+- 76.9 d earlier: sent 79.39 CNY by Transfer to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 3.6 h earlier: sender to receiver, 22.97 CNY by Card
+Is this transaction suspicious? Answer Yes or No.","1. The receiver is a student with limited typical transaction volume and mainly sends money, but this transaction is received and is a small payment (14.53 CNY), which is below the receiver's usual received median (25 CNY) but still within range.  
+2. The receiver usually transacts with merchants (sends 72% of the time), but this is a receive from a card, which is less typical for their pattern of mostly sending money.  
+3. The sender is a regular Food & Beverage merchant who frequently sends payments, but this is an unusual small inbound payment at an atypical hour (21:00), outside their usual active window (15:00–18:00).",N,Y,"reason 3 says sender frequently sends (7 of 8 received) and that 21:00 is outside the sender's window (it is the receiver's, 15:00-18:00)",wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2915504,"SENDER: A 35-year-old married male white-collar worker with below high school education. In a typical month this account makes 1 payment (median 41 CNY, mostly by Transfer) and receives 1 payment (median 42 CNY). It pays 90% of the time to merchants, mainly in Food & Beverage and Manufacturing. It is most active between 12:00 and 15:00.
+RECEIVER: A Medium Food & Beverage merchant, Active, established 2018, registered capital 25,000,000 CNY. In a typical month it receives 721 payments (median 59 CNY) from 1405 distinct payers.
+TRANSACTION: 32.70 CNY by Card on Friday at 12:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 3.7 h earlier: sent 40.14 CNY by Card to a merchant
+- 42.9 d earlier: sent 20.68 CNY by Card to a merchant
+- 42.9 d earlier: sent 92.95 CNY by Cash to a merchant
+- 43.7 d earlier: sent 18.28 CNY by Transfer to a person
+- 47.0 d earlier: sent 178.10 CNY by Transfer to a person
+- 47.2 d earlier: sent 38.81 CNY by Cash to a person
+- 47.9 d earlier: sent 84.36 CNY by Transfer to a merchant
+- 52.1 d earlier: sent 28.96 CNY by Card to a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 3.7 h earlier: received 40.14 CNY by Card from a person
+- 212.5 d earlier: received 11.39 CNY by Mobile from a person
+- 212.6 d earlier: received 210.04 CNY by Cash from a person
+- 212.6 d earlier: received 1.88 CNY by Card from a person
+- 212.7 d earlier: received 224.27 CNY by Card from a person
+- 212.7 d earlier: received 25.95 CNY by Mobile from a person
+- 212.7 d earlier: received 21.50 CAD by Mobile from a person
+- 212.7 d earlier: received 146.61 CNY by Transfer from a person
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 3.7 h earlier: sender to receiver, 40.14 CNY by Card
+Is this transaction suspicious? Answer Yes or No.","1. The sender is a low-education white-collar worker who typically sends small payments (median 41 CNY) to merchants, mostly in Food & Beverage and Manufacturing, but this transaction is a relatively large 32.70 CNY payment to a medium-sized Food & Beverage merchant at an unusual time (Friday at 12:00), outside the sender's usual active window (12:00–15:00 is active, but the day and pattern differ from recent trends).
+
+2. The receiver is a medium-sized, active Food & Beverage merchant that usually receives many small payments (median 59 CNY from 721 payers), but the sender has only sent one payment to this receiver in their recent history, and that was a much smaller amount (40.14 CNY), making this a higher-value and more frequent transaction than expected.
+
+3. The sender's recent transactions are mostly to merchants (especially Food & Beverage and Manufacturing), but the last transaction before this was to a person (Transfer), not a merchant, suggesting a shift in transaction type that is inconsistent with their typical merchant-focused pattern.",N,N,reason 1 calls 32.70 relatively large (below the 41 median) and says 12:00 is outside the 12:00-15:00 window; reason 2 says earlier 40.14 was much smaller than 32.70; reason 3 says last transaction was to a person (it was a merchant),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2948171,"SENDER: A 31-year-old married male retired with graduate degree or higher education. In a typical month this account makes 9 payments (median 170 CNY, mostly by Card) and receives 3 payments (median 24 CNY). It pays 73% of the time to merchants, mainly in Food & Beverage and Manufacturing. It is most active between 15:00 and 18:00.
+RECEIVER: A 42-year-old married male business owner with bachelor's degree education. In a typical month this account makes 8 payments (median 57 CNY, mostly by Mobile) and receives 2 payments (median 61 CNY). It pays 72% of the time to merchants, mainly in Food & Beverage and E-commerce. It is most active between 09:00 and 12:00.
+TRANSACTION: 131.67 CNY by Mobile on Monday at 18:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 5.0 h earlier: sent 114.81 CNY by Mobile to a person
+- 113.1 d earlier: sent 322.24 CNY by Card to a person
+- 115.0 d earlier: sent 278.59 CNY by Transfer to a merchant
+- 116.3 d earlier: sent 36.12 CNY by Mobile to a person
+- 118.4 d earlier: received 26.88 CNY by Cash from a person
+- 119.0 d earlier: received 72.66 CNY by Mobile from a person
+- 119.3 d earlier: received 72.10 CNY by Transfer from a person
+- 123.5 d earlier: received 46.82 CNY by Transfer from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 5.0 h earlier: received 114.81 CNY by Mobile from a person
+- 308.9 d earlier: received 50.46 CNY by Transfer from a person
+- 309.2 d earlier: sent 108.39 CNY by Transfer to a merchant
+- 311.2 d earlier: sent 26.93 CNY by Card to a person
+- 311.3 d earlier: sent 238.59 CNY by Card to a person
+- 311.3 d earlier: sent 104.73 CNY by Cash to a merchant
+- 311.4 d earlier: sent 64.38 CNY by Cash to a person
+- 311.5 d earlier: sent 236.90 CNY by Cash to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 5.0 h earlier: sender to receiver, 114.81 CNY by Mobile
+Is this transaction suspicious? Answer Yes or No.","1. **Sender frequently sends money to persons, but this transaction is to a merchant.**  
+   The sender's recent outgoing transactions mostly go to persons (4 out of 8), while the receiver typically receives from persons. Here, the sender is sending to a merchant, which is less typical for this account.
+
+2. **Timing is outside the sender's usual active window.**  
+   The sender is most active between 15:00–18:00, but this transaction is at 18:00 (borderline) and the receiver is most active earlier (09:00–12:00). The timing is at the edge for the sender but still less aligned with the receiver's pattern.
+
+3. **Receiver usually sends more, but here the sender is sending to the receiver.**  
+   In the receiver's recent transactions, most actions are outgoing (sends), while the sender's pattern includes more incoming. This reversal (sender sending to receiver) is less characteristic for the sender's typical transaction behavior.",N,N,reason 1 says payment is to a merchant (receiver is a person); reason 3 says sender's pattern includes more incoming (9 payments vs 3 received),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2966231,"SENDER: A Medium Food & Beverage merchant, Active, established 2013, registered capital 32,000,000 CNY.
+RECEIVER: A 39-year-old married female other with associate degree education.
+TRANSACTION: 118.65 CNY by Card on Wednesday at 20:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 27 min earlier: received 50.47 CNY by Mobile from a person
+- 39 min earlier: received 66.21 CNY by Card from a person
+- 1.8 h earlier: received 17.75 CNY by Card from a person
+- 2.4 h earlier: received 59.96 CNY by Cash from a person
+- 3.4 h earlier: received 13.50 CNY by Card from a person
+- 3.6 h earlier: received 109.43 CNY by Mobile from a person
+- 4.1 h earlier: received 34.78 CNY by Transfer from a person
+- 4.5 h earlier: received 122.51 CNY by Cash from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 4.7 h earlier: received 141.91 CNY by Card from a merchant
+- 25.0 h earlier: sent 22.55 CNY by Mobile to a merchant
+- 25.2 h earlier: sent 0.41 CNY by Mobile to a merchant
+- 30.0 h earlier: received 23,386.81 CNY by Transfer from a person
+- 30.1 h earlier: sent 167.72 CNY by Mobile to a person
+- 32.7 h earlier: sent 87.27 CNY by Card to a merchant
+- 47.6 h earlier: received 4.36 CNY by Mobile from a person
+- 2.4 d earlier: sent 54.32 CNY by Mobile to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 4.7 h earlier: sender to receiver, 141.91 CNY by Card
+Is this transaction suspicious? Answer Yes or No.","1. The receiver's recent large card receipt (141.91 CNY) contrasts with the small outgoing transaction here (only 118.65 CNY), which is unusual for someone with such high recent inflows.  
+2. The sender is a medium-sized food & beverage merchant with regular, moderate transaction sizes, but the receiver's recent pattern is dominated by large incoming card payments, not typical merchant sales.  
+3. The receiver has a very large transfer received (23,386.81 CNY) recently, suggesting a significant source of funds, which is atypical for a small, regular merchant-like transaction with this sender.",N,Y,reasons 1 and 2 treat 118.65 as outgoing/small and 'large incoming card payments' dominate (only one card receipt),wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0
+2972942,"SENDER: A 42-year-old married male retired with bachelor's degree education. In a typical month this account makes 8 payments (median 71 CNY, mostly by Mobile) and receives 3 payments (median 63 CNY). It pays 80% of the time to merchants, mainly in Food & Beverage and E-commerce. It is most active between 15:00 and 18:00.
+RECEIVER: A 29-year-old single female 9 with graduate degree or higher education.
+TRANSACTION: 9.17 CNY by Transfer on Thursday at 16:00.
+SENDER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 5.9 h earlier: sent 8.04 CNY by Transfer to a person
+- 259.2 d earlier: sent 79.36 CNY by Card to a merchant
+- 260.5 d earlier: sent 405.16 CNY by Mobile to a merchant
+- 261.1 d earlier: sent 50.26 CNY by Mobile to a merchant
+- 264.5 d earlier: sent 71.23 CNY by Mobile to a merchant
+- 268.1 d earlier: received 20.30 CNY by Card from a person
+- 272.0 d earlier: sent 41.16 CNY by Transfer to a merchant
+- 274.1 d earlier: received 47.70 CNY by Transfer from a person
+RECEIVER'S LAST 8 TRANSACTIONS BEFORE THIS ONE:
+- 5.9 h earlier: received 8.04 CNY by Transfer from a person
+- 25.1 d earlier: sent 106.48 CNY by Cash to a person
+- 26.3 d earlier: sent 0.41 CNY by Card to a merchant
+- 27.3 d earlier: sent 10.71 CNY by Mobile to a merchant
+- 27.7 d earlier: received 28.45 CNY by Cash from a person
+- 29.8 d earlier: sent 305.16 CNY by Transfer to a person
+- 30.6 d earlier: sent 129.04 CNY by Card to a merchant
+- 31.4 d earlier: sent 77.96 CNY by Mobile to a merchant
+PRIOR TRANSACTIONS BETWEEN THESE TWO ACCOUNTS: 1
+- 5.9 h earlier: sender to receiver, 8.04 CNY by Transfer
+Is this transaction suspicious? Answer Yes or No.","1. **Unusual Recipient Type:** The receiver is a young, single woman with a graduate degree, which is atypical for the typical older, married male sender who mainly transacts with merchants in familiar sectors.
+
+2. **Timing and Frequency Discrepancy:** The transaction occurred at 16:00 (peak time for the sender), but the receiver is not a regular merchant recipient and the prior transfer from sender to receiver was only 5.9 hours earlier, suggesting a sudden change in pattern.
+
+3. **Amount and Recipient Category:** The low transaction amount (9.17 CNY) and the receiver's lack of typical merchant receiving behavior (she mostly sends money) indicate this may not align with the sender's usual payment habits.",Y,Y,,wp10_edmsgnn_llm_olmo3_zero_shot_sanitised_default_s0

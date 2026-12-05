@@ -12,7 +12,7 @@ ED-MSGNN (Expectation-Deviation Multi-Stream Graph Neural Network) runs in three
 
 Data: TransXion (about 3.0 M transactions, 47,526 accounts with profiles) is the primary benchmark. IBM AMLWorld HI-Small is a second check.
 
-## Headline numbers
+## Results
 
 Sanitised TransXion, test split, mean of five seeds (AP = average precision):
 

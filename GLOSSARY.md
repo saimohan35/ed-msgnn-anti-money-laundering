@@ -27,7 +27,7 @@ One connected group of accounts linked by laundering transactions.
 The dataset as published, including the fields that reveal injected transactions.
 
 **SANITISED view**:
-The dataset with amounts rounded to two decimals, the received-amount field removed and time reduced to the minute. The headline evaluation setting.
+The dataset with amounts rounded to two decimals, the received-amount field removed and time reduced to the minute. The main evaluation setting.
 
 ### Evaluation stages
 

@@ -1,22 +1,44 @@
 # ED-MSGNN for anti-money laundering
 
-Code for the master's thesis *Multi-Stream Context-Aware Graph Neural Networks for Detecting Complex Anti-Money Laundering Typologies*.
+Source code for the MSc thesis *Multi-Stream Context-Aware Graph Neural Networks for Detecting Complex Anti-Money Laundering Typologies*.
 
-The Expectation-Deviation Multi-Stream Graph Neural Network (ED-MSGNN) first learns the expected behaviour of each account without labels. It then scores each transaction from four streams: the transaction network, in which deviating transactions receive more weight; the history between the two accounts; the behaviour of each account; and a text description of each account's profile. Small open-weights language models then re-score the highest-ranked alerts.
+## How the model works
 
-The main dataset is TransXion, a synthetic benchmark of about three million transactions among 47,526 accounts with profiles. IBM AMLWorld HI-Small is used as a second dataset.
+ED-MSGNN (Expectation-Deviation Multi-Stream Graph Neural Network) runs in three stages:
 
-## Main results
+1. **Behaviour pretraining, no labels.** A small causal transformer predicts each account's next event. Its hidden state summarises the account's usual activity; its prediction error ("surprise") says how unusual a new transaction is for the sender and the receiver.
+2. **Supervised detector.** A fusion gate combines four encoders: a graph encoder over earlier transactions with surprise-weighted attention, a GRU over the latest payments between the same sender and receiver, the pretrained behaviour states, and an embedding of a generated one-sentence profile per account.
+3. **Re-scoring (optional).** Local open-weights language models re-rank the top 3,000 alerts.
 
-On the sanitised view of TransXion (test split, mean over five seeds; AP = average precision):
+Data: TransXion (about 3.0 M transactions, 47,526 accounts with profiles) is the primary benchmark. IBM AMLWorld HI-Small is a second check.
 
-- ED-MSGNN had the highest AP of the neural models (0.332). Given the same engineered features, Multi-PNA, a published graph model, reached 0.318.
-- It ranked laundering within the injected set better than the other models compared, mainly through its account-pair history stream.
-- Deviation weighting did not improve detection and made the model more sensitive to evasion edits. Language-model re-scoring did not improve detection.
-- A gradient-boosting model on the same engineered features reached a higher average precision across all transactions (0.386).
-- On IBM AMLWorld, ED-MSGNN ranked behind Multi-PNA and gradient boosting.
+## Headline numbers
 
-An audit of TransXion found four generation artefacts that mark the injected transactions: amounts with more than two decimal places, a zero fee, transactions that repeat an account pair within the same second, and merchant senders. A rule on the decimal count alone reached the F1 of the best published graph model (0.50 against 0.49). The sanitised view rounds amounts to two decimals, removes the received amount and reduces time to the minute. The two artefacts that this cannot remove (merchant senders and repeats within the same minute) are measured with rule baselines. See `results/tables/audit_*.csv` and `results/tables/audit_source_note.md`.
+Sanitised TransXion, test split, mean of five seeds (AP = average precision):
+
+| Model | AP |
+|---|---|
+| LightGBM, all engineered features | 0.386 |
+| ED-MSGNN | 0.332 |
+| Multi-PNA with engineered features | 0.318 |
+| Multi-PNA | 0.238 |
+
+- Inside the injected subset, ED-MSGNN separated laundering from non-laundering better than any other model (Stage B AUC 0.608). The variant without the pair-history GRU lost 0.032 of that AUC.
+- Surprise-weighted attention brought no gain and lowered robustness to evasion edits. Language-model re-scoring brought no gain either.
+- On AMLWorld HI-Small, Multi-PNA and LightGBM both scored above ED-MSGNN.
+
+## Benchmark artefacts
+
+Four properties of the released TransXion files give the injected transactions away. On the raw files, a one-line rule on the number of decimals gets F1 0.50, slightly above 0.49 for the strongest published graph model.
+
+| Artefact | How it is handled |
+|---|---|
+| Amount with more than two decimals | Amounts rounded to cents in the sanitised view |
+| Zero fee | Fee fields and the received amount dropped |
+| Same account pair repeated within one second | Timestamps cut to the minute; repeats within a minute remain and get a rule baseline |
+| Merchant as sender | Cannot be removed; measured with a rule baseline and by reporting person senders separately |
+
+Details: `results/tables/audit_*.csv` and `results/tables/audit_source_note.md`.
 
 Full tables: `results/tables/main.md` (TransXion) and `results/tables/wp13_amlworld.md` (AMLWorld).
 
@@ -90,7 +112,7 @@ uv run python scripts/make_tables.py
 uv run python scripts/make_figures.py
 ```
 
-Every model writes predictions in one common format and is scored only by `amlgnn.evaluate`. Each run directory under `results/runs/` stores the resolved config, git commit, seed and package versions. Features, sequences and graph neighbourhoods for a transaction use only transactions with a strictly earlier time key. The exception is peer-group statistics, which are fitted once on the training split without labels.
+Every model writes predictions in one common format and is scored only by `amlgnn.evaluate`. Each run directory under `results/runs/` stores the resolved config, git commit, seed and package versions. Every input for a transaction (features, event sequences, graph neighbourhoods) is built from transactions whose time key is strictly earlier. The exception is peer-group statistics, which are fitted once on the training split without labels.
 
 ## Licence
 
